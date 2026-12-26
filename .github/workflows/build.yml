@@ -31,4 +31,7 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" NetflixNoAds.apk --title "$GITHUB_REF_NAME" --generate-notes
+        run: |
+          # The release already exists if the tag was made on the releases page.
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" NetflixNoAds.apk --clobber

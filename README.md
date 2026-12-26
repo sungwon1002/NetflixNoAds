@@ -44,7 +44,7 @@ bash build.sh
 
 `KEYSTORE`와 `KEYSTORE_PASSWORD`를 지정하지 않으면 임시 키로 서명합니다.
 
-`v1.0` 같은 태그를 올리면 GitHub Actions가 APK를 빌드해 릴리스를 만듭니다. 저장소 Secrets에 `KEYSTORE_BASE64`와 `KEYSTORE_PASSWORD`가 있어야 합니다.
+릴리스 페이지에서 `v1.0` 같은 태그로 릴리스를 만들거나 태그를 올리면, GitHub Actions가 APK를 빌드해 릴리스에 첨부합니다. 저장소 Secrets에 `KEYSTORE_BASE64`와 `KEYSTORE_PASSWORD`가 있어야 합니다.
 
 ## 고지
 
