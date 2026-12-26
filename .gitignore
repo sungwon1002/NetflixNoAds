@@ -1,0 +1,10 @@
+out/
+*.apk
+*.apks
+*.xapk
+*.idsig
+*.dex
+*.jks
+*.keystore
+*secrets*
+report.txt
